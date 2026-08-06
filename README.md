@@ -38,6 +38,10 @@ pill.ipynb       # 학습 노트북
 pill_retrain.pt  # 학습 모델
 ```
 
+
+## 실행 화면
+
+![실행화면](main_screen.png)
 ---
 
 ## 👨‍💻 Team
